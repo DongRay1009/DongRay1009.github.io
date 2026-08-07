@@ -138,7 +138,7 @@ I earned a B.Eng. in Robotics and Mechatronic Systems Engineering from the Unive
 
 # 📖 Education
 
-- *Aug. 2026 - Present*: M.Eng., Robotics and Mechatronic Systems, University of Detroit Mercy, Detroit, MI.
+- *Aug. 2026 - Present*: M.Eng. in Electrical and Computer Engineering (ECE), University of Detroit Mercy, Detroit, MI. **Robotics and autonomous systems focus.**
 - *Aug. 2025 - May 2026*: B.Eng., Robotics and Mechatronic Systems Engineering, University of Detroit Mercy, Detroit, MI. **GPA: 3.70/4.00, Dean's List.**
 - *Sep. 2022 - Jul. 2025*: B.Eng., Mechanical Design, Manufacturing, and Automation, Beijing University of Chemical Technology, Beijing, China. **GPA: 3.60/4.33.**
 
