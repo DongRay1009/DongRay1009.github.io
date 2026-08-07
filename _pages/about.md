@@ -32,7 +32,7 @@ I earned a B.Eng. in Robotics and Mechatronic Systems Engineering from the Unive
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Humanoid RL</div><video autoplay loop muted playsinline preload="metadata" poster="images/humanoid-isaac-gym-poster.jpg" aria-label="Cropped Isaac Gym recording of humanoid motion-tracking evaluation"><source src="images/humanoid-isaac-gym-evaluation.mp4" type="video/mp4"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
-**PPO Variants for Humanoid Motion Tracking** · *Early 2026*
+**PPO Variants for Humanoid Motion Tracking** · *Sep. 2025 - Nov. 2025*
 
 **Xianglei Dong**
 
