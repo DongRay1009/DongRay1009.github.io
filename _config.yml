@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Xianglei Dong"
-description              : "There is no right answer to life."
+description              : "Robotics and autonomous systems engineer working across ROS 2, SLAM, navigation, perception, and robot learning."
 repository               : "DongRay1009/DongRay1009.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Xianglei Dong"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "University of Detroit Mercy, USA"
+  bio              : "Robotics & Autonomous Systems Engineer"
   location         : "Detroit, MI, USA"
   employer         :
   pubmed           : 
@@ -43,7 +43,7 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : 
+  linkedin         : "dong-xianglei-5256ba398"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
   orcid            : # e.g., "https://orcid.org/xxxx"
   pinterest        :
@@ -136,7 +136,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/Detroit # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
