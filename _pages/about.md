@@ -29,6 +29,22 @@ I earned a B.Eng. in Robotics and Mechatronic Systems Engineering from the Unive
 
 # 📝 Selected Projects
 
+<div class='paper-box' id='drone-vla'><div class='paper-box-image'><div><div class="badge">Drone VLA</div><img src="/images/drone-vla.svg" alt="Illustration of a drone passing to the right of a pillar and returning to its original path" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Vision-Language-Action Navigation for Search and Rescue UAVs** · *Jun. 2026 – Present*
+
+**Xianglei Dong** · Advised by Dr. Mariam Faied, University of Detroit Mercy
+
+How can a drone follow “pass the pillar on the right” when it has to turn left to rejoin its path? I built a ROS 2 system that remembers the requested side throughout the maneuver and checks each velocity command against the latest depth image.
+
+- I fine-tuned the policy offline using **196 RGB-D pairs** from manually piloted DEXI flights.
+- In Isaac Sim, the original policy completed **7 of 8 held-out trials** with no collisions, two near misses and one timeout. Both the original and adapted policies completed all 12 paired development scenarios.
+
+*Manuscript completed* · Safety-Grounded Vision-Language and LLM Framework for Rescue-Oriented UAV Navigation in Disaster Environments
+
+</div></div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Humanoid RL</div><video autoplay loop muted playsinline preload="metadata" poster="images/humanoid-isaac-gym-poster.jpg" aria-label="Cropped Isaac Gym recording of humanoid motion-tracking evaluation"><source src="images/humanoid-isaac-gym-evaluation.mp4" type="video/mp4"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
